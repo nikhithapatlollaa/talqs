@@ -2,6 +2,14 @@
 
 TALQS AI is a GenAI-powered, full-stack web application that leverages advanced Transformer-based Deep Learning models to simplify complex legal texts. Designed to make legal information more accessible to lawyers, researchers, and the general public, it summarizes lengthy judgments and answers legal queries through an intuitive interface. Users can upload documents or input text to receive high-quality summaries and interact with a legal Q&A chatbot. The platform features JWT authentication, user profiles, upload and summarization and multi-turn Q&A. It is built with React, Node.js/Express, MongoDB Atlas, and Python FastAPI for custom models.
 
+## 🎯 Project Objectives
+
+- Simplify lengthy and complex legal judgments using Natural Language Processing.
+- Generate concise and meaningful summaries using Transformer-based models.
+- Enable users to ask questions related to legal information through an interactive chatbot.
+- Integrate deep learning models into a scalable full-stack web application.
+- Improve the accessibility of legal information for researchers, professionals, and the general public.
+  
 ## ✨ Features
 
 - **User Authentication** (JWT, protected routes)
